@@ -11,5 +11,7 @@ async function compile() {
       message_board_addr: process.env.NEXT_MODULE_PUBLISHER_ACCOUNT_ADDRESS,
     },
   });
+
+  
 }
 compile();
